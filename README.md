@@ -1,7 +1,7 @@
 ## Hi there, I'm UT 👋
 
 - 📊 I work as a data analyst
-- 🔬 I'm exploring Bayesian Marketing Mix Modelling (Hill curves and adstock)
+- 🔬 I'm exploring Bayesian Marketing Mix Modelling 
 - 🧠 I'm learning and practising Python 
 - 📍 Based in Bengaluru, India
 

@@ -1,16 +1,14 @@
-## Hi there 👋
+## Hi there, I'm UT 👋
 
-<!--
-**utts-08/utts-08** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- 📊 I work as a data analyst
+- 🔬 I'm exploring Bayesian Marketing Mix Modelling (Hill curves and adstock)
+- 🧠 I'm learning and practising Python 
+- 📍 Based in Bengaluru, India
 
-Here are some ideas to get you started:
+## Skills
+Python · R  · Excel · Bayesian modelling · Statistics  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🌱 A bit about me
+- 🎧 Usually listening to: MUSIC 
+- 🌍 Love to travel
+- 💬 Ask me about: MMM, S-curves, Statistics, or Excel shortcuts
